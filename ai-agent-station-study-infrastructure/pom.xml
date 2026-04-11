@@ -25,6 +25,20 @@
             <groupId>cn.bugstack.ai</groupId>
             <artifactId>ai-agent-station-study-domain</artifactId>
         </dependency>
+        <dependency>
+            <groupId>cn.bugstack.ai</groupId>
+            <artifactId>ai-agent-station-study-types</artifactId>
+        </dependency>
+
+        <!-- JSON 处理库 -->
+        <dependency>
+            <groupId>com.alibaba</groupId>
+            <artifactId>fastjson</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.fasterxml.jackson.core</groupId>
+            <artifactId>jackson-databind</artifactId>
+        </dependency>
     </dependencies>
 
     <build>

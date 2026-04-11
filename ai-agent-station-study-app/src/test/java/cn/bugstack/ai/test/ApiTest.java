@@ -11,9 +11,10 @@ import org.springframework.test.context.junit4.SpringRunner;
 @SpringBootTest
 public class ApiTest {
 
-    @Test
-    public void test() {
-        log.info("测试完成");
+        @Test
+        public void test() {
+              log.info("测试完成");
+        }
+
     }
 
-}
