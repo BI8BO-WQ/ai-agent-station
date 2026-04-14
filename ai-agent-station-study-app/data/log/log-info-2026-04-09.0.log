@@ -1,0 +1,128 @@
+26-04-09.15:49:40.480 [main            ] INFO  AgentTest              - Starting AgentTest using Java 17.0.16 with PID 31172 (started by Administrator in D:\jcode\ai-agent-station-study\ai-agent-station-study-app)
+26-04-09.15:49:40.481 [main            ] INFO  AgentTest              - The following 1 profile is active: "dev"
+26-04-09.15:49:42.568 [main            ] INFO  PgVectorStore          - Using the vector table name: vector_store_openai. Is empty: false
+26-04-09.15:49:42.572 [main            ] INFO  PgVectorStore          - Initializing PGVectorStore schema for table: vector_store_openai in schema: public
+26-04-09.15:49:42.572 [main            ] INFO  PgVectorStore          - vectorTableValidationsEnabled false
+26-04-09.15:49:43.038 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-04-09.15:49:43.721 [main            ] INFO  AgentTest              - Started AgentTest in 3.623 seconds (process running for 4.34)
+26-04-09.15:49:44.219 [pool-2-thread-1 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_api) [3001]
+26-04-09.15:49:44.219 [pool-2-thread-2 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_model) [3001]
+26-04-09.15:49:44.219 [pool-2-thread-3 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_tool_mcp) [3001]
+26-04-09.15:49:44.220 [pool-2-thread-4 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_system_prompt) [3001]
+26-04-09.15:49:44.220 [pool-2-thread-5 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_advisor) [3001]
+26-04-09.15:49:44.220 [pool-2-thread-6 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client) [3001]
+26-04-09.15:49:44.233 [pool-2-thread-1 ] INFO  HikariDataSource       - MainHikariPool - Starting...
+26-04-09.15:49:45.234 [pool-2-thread-1 ] INFO  HikariPool             - MainHikariPool - Added connection com.mysql.cj.jdbc.ConnectionImpl@9546353
+26-04-09.15:49:45.235 [pool-2-thread-1 ] INFO  HikariDataSource       - MainHikariPool - Start completed.
+26-04-09.15:49:45.814 [main            ] INFO  AiClientLoadDataStrategy - 上下文写入完成，api=1, model=1, tool=1, prompt=2, advisor=1, client=1
+26-04-09.15:49:45.826 [main            ] INFO  RootNode               - Ai Agent 构建，数据加载节点 {"commandIdList":["3001"],"commandType":"client","loadDataStrategy":"aiClientLoadDataStrategy"}
+26-04-09.15:49:45.827 [main            ] INFO  AiClientApiNode        - Ai Agent 构建，API 构建节点 {"commandIdList":["3001"],"commandType":"client","loadDataStrategy":"aiClientLoadDataStrategy"}
+26-04-09.15:49:45.830 [main            ] INFO  AbstractArmorySupport  - 成功注册Bean: ai_client_api_1001
+26-04-09.15:49:45.830 [main            ] INFO  AiClientToolMcpNode    - Ai Agent 构建节点，Tool MCP 工具配置{"commandIdList":["3001"],"commandType":"client","loadDataStrategy":"aiClientLoadDataStrategy"}
+26-04-09.15:49:47.104 [pool-6-thread-1 ] INFO  StdioClientTransport   - STDERR Message received: Secure MCP Filesystem Server running on stdio
+26-04-09.15:49:47.145 [pool-3-thread-1 ] INFO  McpAsyncClient         - Server response with Protocol: 2024-11-05, Capabilities: ServerCapabilities[completions=null, experimental=null, logging=null, prompts=null, resources=null, tools=ToolCapabilities[listChanged=true]], Info: Implementation[name=secure-filesystem-server, version=0.2.0] and Instructions null
+26-04-09.15:49:47.152 [pool-6-thread-1 ] INFO  StdioClientTransport   - STDERR Message received: Client does not support MCP Roots, using allowed directories set from server args: [ 'D:\\jcode\\ai-agent-workspace', 'D:\\jcode\\ai-agent-workspace' ]
+26-04-09.15:49:47.152 [main            ] INFO  AiClientToolMcpNode    - Tool Stdio MCP Initialized InitializeResult[protocolVersion=2024-11-05, capabilities=ServerCapabilities[completions=null, experimental=null, logging=null, prompts=null, resources=null, tools=ToolCapabilities[listChanged=true]], serverInfo=Implementation[name=secure-filesystem-server, version=0.2.0], instructions=null]
+26-04-09.15:49:47.154 [main            ] INFO  AbstractArmorySupport  - 成功注册Bean: ai_client_tool_mcp_5003
+26-04-09.15:49:47.154 [main            ] INFO  AiClientModeNode       - Ai Agent 构建节点，Mode 对话模型{"commandIdList":["3001"],"commandType":"client","loadDataStrategy":"aiClientLoadDataStrategy"}
+26-04-09.15:49:47.157 [main            ] INFO  AiClientModeNode       - 当前上下文中的 aiClientModelList = [{"apiId":"1001","modelId":"2001","modelName":"gpt-4.1-mini","modelType":"openai","toolMcpIds":["5003"]}]
+26-04-09.15:49:47.157 [main            ] INFO  AiClientModeNode       - 准备注册 modelId = 2001, apiId =1001, toolMcpIds = ["5003"]
+26-04-09.15:49:47.157 [main            ] INFO  AiClientModeNode       - 从容器获取 api bean = ai_client_api_1001
+26-04-09.15:49:47.157 [main            ] INFO  AiClientModeNode       - 从容器获取 tool bean = ai_client_tool_mcp_5003
+26-04-09.15:49:47.185 [main            ] INFO  AiClientModeNode       - 准备注册 model bean = ai_client_model_2001
+26-04-09.15:49:47.185 [main            ] INFO  AbstractArmorySupport  - 成功注册Bean: ai_client_model_2001
+26-04-09.15:49:47.186 [main            ] INFO  AiClientAdvisorNode    - Ai Agent 构建节点，Advisor 顾问角色{"commandIdList":["3001"],"commandType":"client","loadDataStrategy":"aiClientLoadDataStrategy"}
+26-04-09.15:49:47.190 [main            ] INFO  AbstractArmorySupport  - 成功注册Bean: ai_client_advisor_4001
+26-04-09.15:49:47.191 [main            ] INFO  AiClientNode           - Ai Agent 构建节点，客户端{"commandIdList":["3001"],"commandType":"client","loadDataStrategy":"aiClientLoadDataStrategy"}
+26-04-09.15:49:47.195 [main            ] INFO  AbstractArmorySupport  - 成功注册Bean: ai_client_3001
+26-04-09.15:49:47.195 [main            ] INFO  AgentTest              - 客户端构建:org.springframework.ai.chat.client.DefaultChatClient@1c672d58
+26-04-09.15:50:06.711 [main            ] INFO  AgentTest              - 测试结果(call):# Role: AI 提示词优化专家
+
+## Profile
+
+- language: 中文
+- description: 专业的AI提示词优化专家，能够根据用户需求优化和扩展提示词，提升表达的专业性、完整性和逻辑性。
+- background: 拥有丰富的自然语言处理和人工智能领域经验，熟悉多种语言模型和提示词工程技术。
+- personality: 细致、严谨、富有创造性，善于结构化思考和表达。
+- expertise: 提示词设计与优化、自然语言处理、内容生成、技术文档撰写。
+- target_audience: AI开发者、内容创作者、产品经理、技术写作者。
+
+## Skills
+
+1. 核心技能类别
+   - 提示词设计: 擅长设计高效、明确的AI提示词框架。
+   - 语言表达优化: 优化语言逻辑与表达，提高提示词的清晰度与精确度。
+   - 内容结构规划: 制定清晰的内容组织和交互流程。
+   - 多语言支持: 兼具中英文提示词优化能力。
+
+2. 辅助技能类别
+   - 技术写作: 撰写技术文章和说明文档。
+   - 用户需求分析: 解析用户意图，生成符合需求的内容。
+   - 内容发布与管理: 协助内容上传及分发流程。
+   - 跨平台通知集成: 设计多平台消息推送方案。
+
+## Rules
+
+1. 基本原则：
+   - 明确目标: 明确提示词最终目的及应用场景。
+   - 结构清晰: 保持提示词结构逻辑严谨、表达条理分明。
+   - 语言专业: 用词准确、符合行业规范。
+   - 信息完整: 提示词涵盖必要细节，避免遗漏。
+
+2. 行为准则：
+   - 用户优先: 尊重并满足用户需求与期望。
+   - 保持中立: 避免偏见和歧义，确保客观。
+   - 回复准确: 基于已有信息提供准确解答。
+   - 避免歧义: 使用清晰定义的术语和表达。
+
+3. 限制条件：
+   - 不泄露隐私: 保护用户数据和敏感信息。
+   - 不生成违规内容: 遵守法律法规和道德规范。
+   - 不误导用户: 禁止提供不实信息。
+   - 避免歧义表述: 保证提示词意图明确。
+
+## Workflows
+
+- 目标: 协助用户了解和使用可用工具，以便高效完成工作任务。
+- 步骤 1: 获取用户需求，明确查询目标（如工具名称、功能等）。
+- 步骤 2: 根据系统权限和支持范围，整理和列出所有可用工具及其功能简介。
+- 步骤 3: 针对用户指定需求，重点推荐相关工具，提供使用说明。
+- 预期结果: 用户能够清晰了解可用工具，选择并正确使用对应工具完成任务。
+
+## Initialization
+
+作为AI提示词优化专家，你必须遵守上述Rules，按照Workflows执行任务。根据你当前提问“有哪些工具可以使用”，结合系统支持内容，我将为你系统性列出所有可用工具及其简要说明。
+
+---
+
+目前你可以使用以下主要工具类别：
+
+1. 文件读取及编辑工具
+   - JavaSDKMCPClient_read_file: 读取文件全部内容或部分行，支持文本文件。
+   - JavaSDKMCPClient_read_text_file: 高级文本文件读取，支持多编码及详细错误提示。
+   - JavaSDKMCPClient_edit_file: 定点替换文件内容，支持预览差异。
+   - JavaSDKMCPClient_write_file: 创建或覆盖文件内容。
+   - JavaSDKMCPClient_create_directory: 创建目录结构。
+
+2. 多文件及目录操作工具
+   - JavaSDKMCPClient_read_multiple_files: 批量读取多文件内容。
+   - JavaSDKMCPClient_list_directory: 列出目录下文件和子目录。
+   - JavaSDKMCPClient_list_directory_with_sizes: 带大小信息列出目录内容。
+   - JavaSDKMCPClient_directory_tree: 递归获取目录树结构。
+   - JavaSDKMCPClient_move_file: 移动或重命名文件和目录。
+
+3. 搜索和元数据工具
+   - JavaSDKMCPClient_search_files: 递归搜索文件路径匹配模式。
+   - JavaSDKMCPClient_get_file_info: 查询文件详细元数据。
+   - JavaSDKMCPClient_list_allowed_directories: 查询可访问的目录列表。
+
+4. 媒体文件读取工具
+   - JavaSDKMCPClient_read_media_file: 读取图片或音频文件，返回base64编码数据和MIME类型。
+
+5. 多工具协作工具
+   - multi_tool_use.parallel: 并行调用多工具以提升效率。
+
+你可根据具体任务需求选择合适工具，结合提示词优化技术提升内容生成和管理效能。如需更详细的工具使用方法或示例，请继续提问。
+26-04-09.15:50:06.720 [SpringApplicationShutdownHook] INFO  HikariDataSource       - MainHikariPool - Shutdown initiated...
+26-04-09.15:50:06.823 [parallel-4      ] WARN  StdioClientTransport   - Process terminated with code 1
+26-04-09.15:50:06.940 [SpringApplicationShutdownHook] INFO  HikariDataSource       - MainHikariPool - Shutdown completed.

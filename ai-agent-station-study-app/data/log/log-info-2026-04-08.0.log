@@ -1,0 +1,202 @@
+26-04-08.16:06:40.033 [main            ] INFO  AgentTest              - Starting AgentTest using Java 17.0.16 with PID 25676 (started by Administrator in D:\jcode\ai-agent-station-study\ai-agent-station-study-app)
+26-04-08.16:06:40.034 [main            ] INFO  AgentTest              - The following 1 profile is active: "dev"
+26-04-08.16:06:42.055 [main            ] INFO  PgVectorStore          - Using the vector table name: vector_store_openai. Is empty: false
+26-04-08.16:06:42.058 [main            ] INFO  PgVectorStore          - Initializing PGVectorStore schema for table: vector_store_openai in schema: public
+26-04-08.16:06:42.058 [main            ] INFO  PgVectorStore          - vectorTableValidationsEnabled false
+26-04-08.16:06:42.427 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-04-08.16:06:43.103 [main            ] INFO  AgentTest              - Started AgentTest in 3.512 seconds (process running for 4.375)
+26-04-08.16:06:43.609 [pool-2-thread-1 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_api) [3001]
+26-04-08.16:06:43.609 [pool-2-thread-2 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_model) [3001]
+26-04-08.16:06:43.609 [pool-2-thread-3 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_tool_mcp) [3001]
+26-04-08.16:06:43.609 [pool-2-thread-4 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_system_prompt) [3001]
+26-04-08.16:06:43.610 [pool-2-thread-5 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_advisor) [3001]
+26-04-08.16:06:43.610 [pool-2-thread-6 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client) [3001]
+26-04-08.16:06:43.626 [pool-2-thread-5 ] INFO  HikariDataSource       - MainHikariPool - Starting...
+26-04-08.16:06:43.720 [main            ] INFO  RootNode               - Ai Agent 构建，数据加载节点 {"commandIdList":["3001"],"commandType":"client"}
+26-04-08.16:06:43.720 [main            ] INFO  AiClientApiNode        - Ai Agent 构建，API 构建节点 {"commandIdList":["3001"],"commandType":"client"}
+26-04-08.16:06:43.720 [main            ] WARN  AiClientApiNode        - 没有需要被初始化的 ai client api
+26-04-08.16:13:28.282 [main            ] INFO  AgentTest              - Starting AgentTest using Java 17.0.16 with PID 33892 (started by Administrator in D:\jcode\ai-agent-station-study\ai-agent-station-study-app)
+26-04-08.16:13:28.283 [main            ] INFO  AgentTest              - The following 1 profile is active: "dev"
+26-04-08.16:13:30.286 [main            ] INFO  PgVectorStore          - Using the vector table name: vector_store_openai. Is empty: false
+26-04-08.16:13:30.290 [main            ] INFO  PgVectorStore          - Initializing PGVectorStore schema for table: vector_store_openai in schema: public
+26-04-08.16:13:30.290 [main            ] INFO  PgVectorStore          - vectorTableValidationsEnabled false
+26-04-08.16:13:30.711 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-04-08.16:13:31.463 [main            ] INFO  AgentTest              - Started AgentTest in 3.558 seconds (process running for 4.295)
+26-04-08.16:13:32.047 [pool-2-thread-1 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_api) [3001]
+26-04-08.16:13:32.047 [pool-2-thread-2 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_model) [3001]
+26-04-08.16:13:32.048 [pool-2-thread-4 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_system_prompt) [3001]
+26-04-08.16:13:32.048 [pool-2-thread-5 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_advisor) [3001]
+26-04-08.16:13:32.048 [pool-2-thread-3 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_tool_mcp) [3001]
+26-04-08.16:13:32.048 [pool-2-thread-6 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client) [3001]
+26-04-08.16:13:32.065 [pool-2-thread-5 ] INFO  HikariDataSource       - MainHikariPool - Starting...
+26-04-08.16:13:46.455 [pool-2-thread-6 ] INFO  HikariDataSource       - MainHikariPool - Starting...
+26-04-08.16:14:03.141 [pool-2-thread-2 ] INFO  HikariDataSource       - MainHikariPool - Starting...
+26-04-08.16:14:15.852 [pool-2-thread-4 ] INFO  HikariDataSource       - MainHikariPool - Starting...
+26-04-08.16:14:28.625 [pool-2-thread-3 ] INFO  HikariDataSource       - MainHikariPool - Starting...
+26-04-08.16:14:44.707 [pool-2-thread-1 ] INFO  HikariDataSource       - MainHikariPool - Starting...
+26-04-08.16:18:51.362 [main            ] INFO  AgentTest              - Starting AgentTest using Java 17.0.16 with PID 19912 (started by Administrator in D:\jcode\ai-agent-station-study\ai-agent-station-study-app)
+26-04-08.16:18:51.363 [main            ] INFO  AgentTest              - The following 1 profile is active: "dev"
+26-04-08.16:18:53.570 [main            ] INFO  PgVectorStore          - Using the vector table name: vector_store_openai. Is empty: false
+26-04-08.16:18:53.574 [main            ] INFO  PgVectorStore          - Initializing PGVectorStore schema for table: vector_store_openai in schema: public
+26-04-08.16:18:53.574 [main            ] INFO  PgVectorStore          - vectorTableValidationsEnabled false
+26-04-08.16:18:53.940 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-04-08.16:18:54.642 [main            ] INFO  AgentTest              - Started AgentTest in 3.7 seconds (process running for 4.501)
+26-04-08.16:18:55.171 [pool-2-thread-2 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_model) [3001]
+26-04-08.16:18:55.171 [pool-2-thread-1 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_api) [3001]
+26-04-08.16:18:55.171 [pool-2-thread-3 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_tool_mcp) [3001]
+26-04-08.16:18:55.172 [pool-2-thread-4 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_system_prompt) [3001]
+26-04-08.16:18:55.172 [pool-2-thread-5 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_advisor) [3001]
+26-04-08.16:18:55.172 [pool-2-thread-6 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client) [3001]
+26-04-08.16:18:55.187 [pool-2-thread-5 ] INFO  HikariDataSource       - MainHikariPool - Starting...
+26-04-08.16:19:36.763 [pool-2-thread-3 ] INFO  HikariDataSource       - MainHikariPool - Starting...
+26-04-08.16:19:51.663 [pool-2-thread-6 ] INFO  HikariDataSource       - MainHikariPool - Starting...
+26-04-08.16:20:04.780 [pool-2-thread-4 ] INFO  HikariDataSource       - MainHikariPool - Starting...
+26-04-08.16:20:23.670 [pool-2-thread-2 ] INFO  HikariDataSource       - MainHikariPool - Starting...
+26-04-08.16:20:43.610 [pool-2-thread-1 ] INFO  HikariDataSource       - MainHikariPool - Starting...
+26-04-08.18:47:20.020 [main            ] INFO  AgentTest              - Starting AgentTest using Java 17.0.16 with PID 11228 (started by Administrator in D:\jcode\ai-agent-station-study\ai-agent-station-study-app)
+26-04-08.18:47:20.021 [main            ] INFO  AgentTest              - The following 1 profile is active: "dev"
+26-04-08.18:47:21.968 [main            ] INFO  PgVectorStore          - Using the vector table name: vector_store_openai. Is empty: false
+26-04-08.18:47:21.973 [main            ] INFO  PgVectorStore          - Initializing PGVectorStore schema for table: vector_store_openai in schema: public
+26-04-08.18:47:21.973 [main            ] INFO  PgVectorStore          - vectorTableValidationsEnabled false
+26-04-08.18:47:22.353 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-04-08.18:47:23.056 [main            ] INFO  AgentTest              - Started AgentTest in 3.435 seconds (process running for 4.197)
+26-04-08.18:47:23.584 [pool-2-thread-1 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_api) [3001]
+26-04-08.18:47:23.584 [pool-2-thread-2 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_model) [3001]
+26-04-08.18:47:23.584 [pool-2-thread-4 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_system_prompt) [3001]
+26-04-08.18:47:23.584 [pool-2-thread-3 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_tool_mcp) [3001]
+26-04-08.18:47:23.584 [pool-2-thread-5 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_advisor) [3001]
+26-04-08.18:47:23.585 [pool-2-thread-6 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client) [3001]
+26-04-08.18:47:23.597 [pool-2-thread-1 ] INFO  HikariDataSource       - MainHikariPool - Starting...
+26-04-08.18:47:24.118 [pool-2-thread-1 ] INFO  HikariPool             - MainHikariPool - Added connection com.mysql.cj.jdbc.ConnectionImpl@777cc785
+26-04-08.18:47:24.119 [pool-2-thread-1 ] INFO  HikariDataSource       - MainHikariPool - Start completed.
+26-04-08.18:47:24.814 [main            ] INFO  RootNode               - Ai Agent 构建，数据加载节点 {"commandIdList":["3001"],"commandType":"client"}
+26-04-08.18:47:24.814 [main            ] INFO  AiClientApiNode        - Ai Agent 构建，API 构建节点 {"commandIdList":["3001"],"commandType":"client"}
+26-04-08.18:47:24.818 [main            ] INFO  AbstractArmorySupport  - 成功注册Bean: ai_client_api_1001
+26-04-08.18:47:24.818 [main            ] INFO  AgentTest              - 测试结果：org.springframework.ai.openai.api.OpenAiApi@48e724f9
+26-04-08.18:47:24.826 [SpringApplicationShutdownHook] INFO  HikariDataSource       - MainHikariPool - Shutdown initiated...
+26-04-08.18:47:25.911 [SpringApplicationShutdownHook] INFO  HikariDataSource       - MainHikariPool - Shutdown completed.
+26-04-08.20:46:29.404 [main            ] INFO  AgentTest              - Starting AgentTest using Java 17.0.16 with PID 28508 (started by Administrator in D:\jcode\ai-agent-station-study\ai-agent-station-study-app)
+26-04-08.20:46:29.405 [main            ] INFO  AgentTest              - The following 1 profile is active: "dev"
+26-04-08.20:46:31.600 [main            ] INFO  PgVectorStore          - Using the vector table name: vector_store_openai. Is empty: false
+26-04-08.20:46:31.604 [main            ] INFO  PgVectorStore          - Initializing PGVectorStore schema for table: vector_store_openai in schema: public
+26-04-08.20:46:31.605 [main            ] INFO  PgVectorStore          - vectorTableValidationsEnabled false
+26-04-08.20:46:31.944 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-04-08.20:46:32.657 [main            ] INFO  AgentTest              - Started AgentTest in 3.681 seconds (process running for 4.424)
+26-04-08.20:46:33.167 [pool-2-thread-1 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_api) [3001]
+26-04-08.20:46:33.168 [pool-2-thread-2 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_model) [3001]
+26-04-08.20:46:33.168 [pool-2-thread-3 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_tool_mcp) [3001]
+26-04-08.20:46:33.169 [pool-2-thread-4 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_system_prompt) [3001]
+26-04-08.20:46:33.169 [pool-2-thread-5 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_advisor) [3001]
+26-04-08.20:46:33.169 [pool-2-thread-6 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client) [3001]
+26-04-08.20:46:33.183 [pool-2-thread-4 ] INFO  HikariDataSource       - MainHikariPool - Starting...
+26-04-08.20:46:34.292 [pool-2-thread-4 ] INFO  HikariPool             - MainHikariPool - Added connection com.mysql.cj.jdbc.ConnectionImpl@28fa4480
+26-04-08.20:46:34.293 [pool-2-thread-4 ] INFO  HikariDataSource       - MainHikariPool - Start completed.
+26-04-08.20:46:34.918 [main            ] INFO  RootNode               - Ai Agent 构建，数据加载节点 {"commandIdList":["3001"],"commandType":"client","loadDataStrategy":"aiClientLoadDataStrategy"}
+26-04-08.20:46:34.918 [main            ] INFO  AiClientApiNode        - Ai Agent 构建，API 构建节点 {"commandIdList":["3001"],"commandType":"client","loadDataStrategy":"aiClientLoadDataStrategy"}
+26-04-08.20:46:34.918 [main            ] WARN  AiClientApiNode        - 没有需要被初始化的 ai client api
+26-04-08.20:46:34.932 [SpringApplicationShutdownHook] INFO  HikariDataSource       - MainHikariPool - Shutdown initiated...
+26-04-08.20:46:35.038 [SpringApplicationShutdownHook] INFO  HikariDataSource       - MainHikariPool - Shutdown completed.
+26-04-08.20:55:08.825 [main            ] INFO  AgentTest              - Starting AgentTest using Java 17.0.16 with PID 15504 (started by Administrator in D:\jcode\ai-agent-station-study\ai-agent-station-study-app)
+26-04-08.20:55:08.827 [main            ] INFO  AgentTest              - The following 1 profile is active: "dev"
+26-04-08.20:55:11.056 [main            ] INFO  PgVectorStore          - Using the vector table name: vector_store_openai. Is empty: false
+26-04-08.20:55:11.060 [main            ] INFO  PgVectorStore          - Initializing PGVectorStore schema for table: vector_store_openai in schema: public
+26-04-08.20:55:11.060 [main            ] INFO  PgVectorStore          - vectorTableValidationsEnabled false
+26-04-08.20:55:11.443 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-04-08.20:55:12.174 [main            ] INFO  AgentTest              - Started AgentTest in 3.741 seconds (process running for 4.504)
+26-04-08.20:55:12.676 [pool-2-thread-2 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_model) [3001]
+26-04-08.20:55:12.676 [pool-2-thread-1 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_api) [3001]
+26-04-08.20:55:12.676 [pool-2-thread-3 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_tool_mcp) [3001]
+26-04-08.20:55:12.676 [pool-2-thread-4 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_system_prompt) [3001]
+26-04-08.20:55:12.676 [pool-2-thread-5 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_advisor) [3001]
+26-04-08.20:55:12.676 [pool-2-thread-6 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client) [3001]
+26-04-08.20:55:12.693 [pool-2-thread-6 ] INFO  HikariDataSource       - MainHikariPool - Starting...
+26-04-08.20:55:14.546 [pool-2-thread-6 ] INFO  HikariPool             - MainHikariPool - Added connection com.mysql.cj.jdbc.ConnectionImpl@5a5586cd
+26-04-08.20:55:14.547 [pool-2-thread-6 ] INFO  HikariDataSource       - MainHikariPool - Start completed.
+26-04-08.20:55:15.257 [main            ] INFO  RootNode               - Ai Agent 构建，数据加载节点 {"commandIdList":["3001"],"commandType":"client","loadDataStrategy":"aiClientLoadDataStrategy"}
+26-04-08.20:55:15.258 [main            ] INFO  AiClientApiNode        - Ai Agent 构建，API 构建节点 {"commandIdList":["3001"],"commandType":"client","loadDataStrategy":"aiClientLoadDataStrategy"}
+26-04-08.20:55:15.258 [main            ] WARN  AiClientApiNode        - 没有需要被初始化的 ai client api
+26-04-08.20:55:15.271 [SpringApplicationShutdownHook] INFO  HikariDataSource       - MainHikariPool - Shutdown initiated...
+26-04-08.20:55:15.486 [SpringApplicationShutdownHook] INFO  HikariDataSource       - MainHikariPool - Shutdown completed.
+26-04-08.20:58:33.848 [main            ] INFO  AgentTest              - Starting AgentTest using Java 17.0.16 with PID 23320 (started by Administrator in D:\jcode\ai-agent-station-study\ai-agent-station-study-app)
+26-04-08.20:58:33.848 [main            ] INFO  AgentTest              - The following 1 profile is active: "dev"
+26-04-08.20:58:35.972 [main            ] INFO  PgVectorStore          - Using the vector table name: vector_store_openai. Is empty: false
+26-04-08.20:58:35.976 [main            ] INFO  PgVectorStore          - Initializing PGVectorStore schema for table: vector_store_openai in schema: public
+26-04-08.20:58:35.976 [main            ] INFO  PgVectorStore          - vectorTableValidationsEnabled false
+26-04-08.20:58:36.312 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-04-08.20:58:36.998 [main            ] INFO  AgentTest              - Started AgentTest in 3.555 seconds (process running for 4.32)
+26-04-08.20:58:37.507 [pool-2-thread-1 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_api) [3001]
+26-04-08.20:58:37.507 [pool-2-thread-3 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_tool_mcp) [3001]
+26-04-08.20:58:37.507 [pool-2-thread-2 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_model) [3001]
+26-04-08.20:58:37.507 [pool-2-thread-4 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_system_prompt) [3001]
+26-04-08.20:58:37.507 [pool-2-thread-5 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_advisor) [3001]
+26-04-08.20:58:37.507 [pool-2-thread-6 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client) [3001]
+26-04-08.20:58:37.521 [pool-2-thread-3 ] INFO  HikariDataSource       - MainHikariPool - Starting...
+26-04-08.20:58:38.338 [pool-2-thread-3 ] INFO  HikariPool             - MainHikariPool - Added connection com.mysql.cj.jdbc.ConnectionImpl@7297d560
+26-04-08.20:58:38.339 [pool-2-thread-3 ] INFO  HikariDataSource       - MainHikariPool - Start completed.
+26-04-08.20:58:38.817 [main            ] INFO  AiClientLoadDataStrategy - 上下文写入完成，api=0, model=0, tool=0, prompt=0, advisor=0, client=1
+26-04-08.20:58:38.917 [main            ] INFO  RootNode               - Ai Agent 构建，数据加载节点 {"commandIdList":["3001"],"commandType":"client","loadDataStrategy":"aiClientLoadDataStrategy"}
+26-04-08.20:58:38.917 [main            ] INFO  AiClientApiNode        - Ai Agent 构建，API 构建节点 {"commandIdList":["3001"],"commandType":"client","loadDataStrategy":"aiClientLoadDataStrategy"}
+26-04-08.20:58:38.917 [main            ] WARN  AiClientApiNode        - 没有需要被初始化的 ai client api
+26-04-08.20:58:38.928 [SpringApplicationShutdownHook] INFO  HikariDataSource       - MainHikariPool - Shutdown initiated...
+26-04-08.20:58:39.146 [SpringApplicationShutdownHook] INFO  HikariDataSource       - MainHikariPool - Shutdown completed.
+26-04-08.21:01:33.686 [main            ] INFO  AgentTest              - Starting AgentTest using Java 17.0.16 with PID 33424 (started by Administrator in D:\jcode\ai-agent-station-study\ai-agent-station-study-app)
+26-04-08.21:01:33.688 [main            ] INFO  AgentTest              - The following 1 profile is active: "dev"
+26-04-08.21:01:35.794 [main            ] INFO  PgVectorStore          - Using the vector table name: vector_store_openai. Is empty: false
+26-04-08.21:01:35.798 [main            ] INFO  PgVectorStore          - Initializing PGVectorStore schema for table: vector_store_openai in schema: public
+26-04-08.21:01:35.798 [main            ] INFO  PgVectorStore          - vectorTableValidationsEnabled false
+26-04-08.21:01:36.163 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-04-08.21:01:36.749 [main            ] INFO  AgentTest              - Started AgentTest in 3.443 seconds (process running for 4.185)
+26-04-08.21:01:37.353 [pool-2-thread-1 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_api) [3001]
+26-04-08.21:01:37.354 [pool-2-thread-2 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_model) [3001]
+26-04-08.21:01:37.355 [pool-2-thread-3 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_tool_mcp) [3001]
+26-04-08.21:01:37.355 [pool-2-thread-4 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_system_prompt) [3001]
+26-04-08.21:01:37.355 [pool-2-thread-5 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_advisor) [3001]
+26-04-08.21:01:37.356 [pool-2-thread-6 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client) [3001]
+26-04-08.21:01:37.373 [pool-2-thread-1 ] INFO  HikariDataSource       - MainHikariPool - Starting...
+26-04-08.21:01:38.215 [pool-2-thread-1 ] INFO  HikariPool             - MainHikariPool - Added connection com.mysql.cj.jdbc.ConnectionImpl@1bf4465c
+26-04-08.21:01:38.217 [pool-2-thread-1 ] INFO  HikariDataSource       - MainHikariPool - Start completed.
+26-04-08.21:01:38.883 [main            ] INFO  AiClientLoadDataStrategy - 上下文写入完成，api=1, model=1, tool=1, prompt=2, advisor=1, client=1
+26-04-08.21:01:38.893 [main            ] INFO  RootNode               - Ai Agent 构建，数据加载节点 {"commandIdList":["3001"],"commandType":"client","loadDataStrategy":"aiClientLoadDataStrategy"}
+26-04-08.21:01:38.893 [main            ] INFO  AiClientApiNode        - Ai Agent 构建，API 构建节点 {"commandIdList":["3001"],"commandType":"client","loadDataStrategy":"aiClientLoadDataStrategy"}
+26-04-08.21:01:38.896 [main            ] INFO  AbstractArmorySupport  - 成功注册Bean: ai_client_api_1001
+26-04-08.21:01:38.897 [main            ] INFO  AiClientToolMcpNode    - Ai Agent 构建节点，Tool MCP 工具配置{"commandIdList":["3001"],"commandType":"client","loadDataStrategy":"aiClientLoadDataStrategy"}
+26-04-08.21:01:38.909 [SpringApplicationShutdownHook] INFO  HikariDataSource       - MainHikariPool - Shutdown initiated...
+26-04-08.21:01:39.416 [SpringApplicationShutdownHook] INFO  HikariDataSource       - MainHikariPool - Shutdown completed.
+26-04-08.21:05:00.863 [main            ] INFO  AgentTest              - Starting AgentTest using Java 17.0.16 with PID 31076 (started by Administrator in D:\jcode\ai-agent-station-study\ai-agent-station-study-app)
+26-04-08.21:05:00.864 [main            ] INFO  AgentTest              - The following 1 profile is active: "dev"
+26-04-08.21:05:02.980 [main            ] INFO  PgVectorStore          - Using the vector table name: vector_store_openai. Is empty: false
+26-04-08.21:05:02.984 [main            ] INFO  PgVectorStore          - Initializing PGVectorStore schema for table: vector_store_openai in schema: public
+26-04-08.21:05:02.984 [main            ] INFO  PgVectorStore          - vectorTableValidationsEnabled false
+26-04-08.21:05:03.336 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-04-08.21:05:04.030 [main            ] INFO  AgentTest              - Started AgentTest in 3.558 seconds (process running for 4.329)
+26-04-08.21:05:04.571 [pool-2-thread-2 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_model) [3001]
+26-04-08.21:05:04.571 [pool-2-thread-1 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_api) [3001]
+26-04-08.21:05:04.572 [pool-2-thread-3 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_tool_mcp) [3001]
+26-04-08.21:05:04.573 [pool-2-thread-4 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_system_prompt) [3001]
+26-04-08.21:05:04.573 [pool-2-thread-6 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client) [3001]
+26-04-08.21:05:04.573 [pool-2-thread-5 ] INFO  AiClientLoadDataStrategy - 查询配置数据(ai_client_advisor) [3001]
+26-04-08.21:05:04.588 [pool-2-thread-5 ] INFO  HikariDataSource       - MainHikariPool - Starting...
+26-04-08.21:05:05.344 [pool-2-thread-5 ] INFO  HikariPool             - MainHikariPool - Added connection com.mysql.cj.jdbc.ConnectionImpl@2b360743
+26-04-08.21:05:05.347 [pool-2-thread-5 ] INFO  HikariDataSource       - MainHikariPool - Start completed.
+26-04-08.21:05:06.089 [main            ] INFO  AiClientLoadDataStrategy - 上下文写入完成，api=1, model=1, tool=1, prompt=2, advisor=1, client=1
+26-04-08.21:05:06.100 [main            ] INFO  RootNode               - Ai Agent 构建，数据加载节点 {"commandIdList":["3001"],"commandType":"client","loadDataStrategy":"aiClientLoadDataStrategy"}
+26-04-08.21:05:06.100 [main            ] INFO  AiClientApiNode        - Ai Agent 构建，API 构建节点 {"commandIdList":["3001"],"commandType":"client","loadDataStrategy":"aiClientLoadDataStrategy"}
+26-04-08.21:05:06.103 [main            ] INFO  AbstractArmorySupport  - 成功注册Bean: ai_client_api_1001
+26-04-08.21:05:06.103 [main            ] INFO  AiClientToolMcpNode    - Ai Agent 构建节点，Tool MCP 工具配置{"commandIdList":["3001"],"commandType":"client","loadDataStrategy":"aiClientLoadDataStrategy"}
+26-04-08.21:05:07.376 [pool-6-thread-1 ] INFO  StdioClientTransport   - STDERR Message received: Secure MCP Filesystem Server running on stdio
+26-04-08.21:05:07.416 [pool-3-thread-1 ] INFO  McpAsyncClient         - Server response with Protocol: 2024-11-05, Capabilities: ServerCapabilities[completions=null, experimental=null, logging=null, prompts=null, resources=null, tools=ToolCapabilities[listChanged=true]], Info: Implementation[name=secure-filesystem-server, version=0.2.0] and Instructions null
+26-04-08.21:05:07.423 [pool-6-thread-1 ] INFO  StdioClientTransport   - STDERR Message received: Client does not support MCP Roots, using allowed directories set from server args: [ 'D:\\jcode\\ai-agent-workspace', 'D:\\jcode\\ai-agent-workspace' ]
+26-04-08.21:05:07.422 [main            ] INFO  AiClientToolMcpNode    - Tool Stdio MCP Initialized InitializeResult[protocolVersion=2024-11-05, capabilities=ServerCapabilities[completions=null, experimental=null, logging=null, prompts=null, resources=null, tools=ToolCapabilities[listChanged=true]], serverInfo=Implementation[name=secure-filesystem-server, version=0.2.0], instructions=null]
+26-04-08.21:05:07.424 [main            ] INFO  AbstractArmorySupport  - 成功注册Bean: ai_client_tool_mcp_5003
+26-04-08.21:05:07.424 [main            ] INFO  AiClientModeNode       - Ai Agent 构建节点，Mode 对话模型{"commandIdList":["3001"],"commandType":"client","loadDataStrategy":"aiClientLoadDataStrategy"}
+26-04-08.21:05:07.426 [main            ] INFO  AiClientModeNode       - 当前上下文中的 aiClientModelList = [{"apiId":"1001","modelId":"2001","modelName":"gpt-4.1-mini","modelType":"openai","toolMcpIds":["5003"]}]
+26-04-08.21:05:07.426 [main            ] INFO  AiClientModeNode       - 准备注册 modelId = 2001, apiId =1001, toolMcpIds = ["5003"]
+26-04-08.21:05:07.428 [main            ] INFO  AiClientModeNode       - 从容器获取 api bean = ai_client_api_1001
+26-04-08.21:05:07.428 [main            ] INFO  AiClientModeNode       - 从容器获取 tool bean = ai_client_tool_mcp_5003
+26-04-08.21:05:07.453 [main            ] INFO  AiClientModeNode       - 准备注册 model bean = ai_client_model_2001
+26-04-08.21:05:07.454 [main            ] INFO  AbstractArmorySupport  - 成功注册Bean: ai_client_model_2001
+26-04-08.21:05:07.454 [main            ] INFO  AgentTest              - 模型构建:OpenAiChatModel [defaultOptions=OpenAiChatOptions: {"streamUsage":false,"model":"gpt-4.1-mini"}]
+26-04-08.21:05:14.808 [main            ] INFO  AgentTest              - 测试结果(call):{"metadata":{"empty":false,"id":"chatcmpl-DSMsiIrk9l3FwU12PzjqBZY7wVe1c","model":"gpt-4.1-mini-2025-04-14","rateLimit":{},"usage":{"promptTokens":2548,"completionTokens":69,"totalTokens":2617}},"result":{"metadata":{"contentFilters":[],"empty":true,"finishReason":"STOP"},"output":{"media":[],"messageType":"ASSISTANT","metadata":{"role":"ASSISTANT","messageType":"ASSISTANT","refusal":"","finishReason":"STOP","index":0,"annotations":[],"id":"chatcmpl-DSMsiIrk9l3FwU12PzjqBZY7wVe1c"},"text":"已在 D:/jcode/ai-agent-workspace 目录下创建了名为 txt.md 的文件。请问还需要进行其它操作吗？"{"$ref":"$.metadata.rateLimit.usage.result.metadata.contentFilters.output.metadata.annotations"}}},"results":[{"$ref":"$.metadata.rateLimit.usage.result"}]}
+26-04-08.21:05:14.817 [SpringApplicationShutdownHook] INFO  HikariDataSource       - MainHikariPool - Shutdown initiated...
+26-04-08.21:05:14.933 [parallel-6      ] WARN  StdioClientTransport   - Process terminated with code 1
+26-04-08.21:05:15.024 [SpringApplicationShutdownHook] INFO  HikariDataSource       - MainHikariPool - Shutdown completed.

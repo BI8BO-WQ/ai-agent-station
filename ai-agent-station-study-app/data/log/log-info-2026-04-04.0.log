@@ -1,0 +1,503 @@
+26-04-04.15:50:10.052 [main            ] INFO  OpenAiTest             - Starting OpenAiTest using Java 17.0.16 with PID 31208 (started by Administrator in D:\jcode\ai-agent-station-study\ai-agent-station-study-app)
+26-04-04.15:50:10.053 [main            ] INFO  OpenAiTest             - The following 1 profile is active: "dev"
+26-04-04.15:50:10.905 [main            ] WARN  ClassPathMapperScanner - No MyBatis mapper was found in '[cn.bugstack.ai]' package. Please check your configuration.
+26-04-04.15:50:11.513 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-04-04.15:50:12.498 [main            ] WARN  GenericWebApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'openAiAudioSpeechModel' defined in class path resource [org/springframework/ai/model/openai/autoconfigure/OpenAiAudioSpeechAutoConfiguration.class]: Failed to instantiate [org.springframework.ai.openai.OpenAiAudioSpeechModel]: Factory method 'openAiAudioSpeechModel' threw exception with message: OpenAI API key must be set. Use the connection property: spring.ai.openai.api-key or spring.ai.openai.speech.api-key property.
+26-04-04.15:50:12.531 [main            ] INFO  ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+26-04-04.15:50:12.559 [main            ] ERROR SpringApplication      - Application run failed
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'openAiAudioSpeechModel' defined in class path resource [org/springframework/ai/model/openai/autoconfigure/OpenAiAudioSpeechAutoConfiguration.class]: Failed to instantiate [org.springframework.ai.openai.OpenAiAudioSpeechModel]: Factory method 'openAiAudioSpeechModel' threw exception with message: OpenAI API key must be set. Use the connection property: spring.ai.openai.api-key or spring.ai.openai.speech.api-key property.
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:657)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:645)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1361)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1191)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:563)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:346)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1155)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1121)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1056)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:987)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:627)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.test.context.SpringBootContextLoader.lambda$loadContext$3(SpringBootContextLoader.java:137)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:58)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:46)
+	at org.springframework.boot.SpringApplication.withHook(SpringApplication.java:1461)
+	at org.springframework.boot.test.context.SpringBootContextLoader$ContextLoaderHook.run(SpringBootContextLoader.java:553)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:137)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:108)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContextInternal(DefaultCacheAwareContextLoaderDelegate.java:225)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:152)
+	at org.springframework.test.context.support.DefaultTestContext.getApplicationContext(DefaultTestContext.java:130)
+	at org.springframework.test.context.web.ServletTestExecutionListener.setUpRequestContextIfNecessary(ServletTestExecutionListener.java:200)
+	at org.springframework.test.context.web.ServletTestExecutionListener.prepareTestInstance(ServletTestExecutionListener.java:139)
+	at org.springframework.test.context.TestContextManager.prepareTestInstance(TestContextManager.java:260)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.createTest(SpringJUnit4ClassRunner.java:228)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner$1.runReflectiveCall(SpringJUnit4ClassRunner.java:289)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.methodBlock(SpringJUnit4ClassRunner.java:291)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.runChild(SpringJUnit4ClassRunner.java:247)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.runChild(SpringJUnit4ClassRunner.java:97)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.springframework.test.context.junit4.statements.RunBeforeTestClassCallbacks.evaluate(RunBeforeTestClassCallbacks.java:61)
+	at org.springframework.test.context.junit4.statements.RunAfterTestClassCallbacks.evaluate(RunAfterTestClassCallbacks.java:70)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.run(SpringJUnit4ClassRunner.java:191)
+	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+	at com.intellij.junit4.JUnit4IdeaTestRunner.startRunnerWithArgs(JUnit4IdeaTestRunner.java:69)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater$1.execute(IdeaTestRunner.java:38)
+	at com.intellij.rt.execution.junit.TestsRepeater.repeat(TestsRepeater.java:11)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
+	at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:232)
+	at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:55)
+Caused by: org.springframework.beans.BeanInstantiationException: Failed to instantiate [org.springframework.ai.openai.OpenAiAudioSpeechModel]: Factory method 'openAiAudioSpeechModel' threw exception with message: OpenAI API key must be set. Use the connection property: spring.ai.openai.api-key or spring.ai.openai.speech.api-key property.
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.lambda$instantiate$0(SimpleInstantiationStrategy.java:199)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiateWithFactoryMethod(SimpleInstantiationStrategy.java:88)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:168)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:653)
+	... 53 common frames omitted
+Caused by: java.lang.IllegalArgumentException: OpenAI API key must be set. Use the connection property: spring.ai.openai.api-key or spring.ai.openai.speech.api-key property.
+	at org.springframework.util.Assert.hasText(Assert.java:253)
+	at org.springframework.ai.model.openai.autoconfigure.OpenAIAutoConfigurationUtil.resolveConnectionProperties(OpenAIAutoConfigurationUtil.java:59)
+	at org.springframework.ai.model.openai.autoconfigure.OpenAiAudioSpeechAutoConfiguration.openAiAudioSpeechModel(OpenAiAudioSpeechAutoConfiguration.java:68)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.lambda$instantiate$0(SimpleInstantiationStrategy.java:171)
+	... 56 common frames omitted
+26-04-04.15:50:12.566 [main            ] WARN  TestContextManager     - Caught exception while allowing TestExecutionListener [org.springframework.test.context.web.ServletTestExecutionListener] to prepare test instance [cn.bugstack.ai.test.spring.ai.OpenAiTest@1f26b992]
+java.lang.IllegalStateException: Failed to load ApplicationContext for [WebMergedContextConfiguration@74ce7fdf testClass = cn.bugstack.ai.test.spring.ai.OpenAiTest, locations = [], classes = [cn.bugstack.ai.Application], contextInitializerClasses = [], activeProfiles = [], propertySourceDescriptors = [], propertySourceProperties = ["org.springframework.boot.test.context.SpringBootTestContextBootstrapper=true"], contextCustomizers = [org.springframework.boot.test.context.filter.ExcludeFilterContextCustomizer@38d8f54a, org.springframework.boot.test.json.DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer@35d019a3, org.springframework.boot.test.mock.mockito.MockitoContextCustomizer@0, org.springframework.boot.test.web.client.TestRestTemplateContextCustomizer@55182842, org.springframework.boot.test.web.reactive.server.WebTestClientContextCustomizer@77888435, org.springframework.boot.test.web.reactor.netty.DisableReactorResourceFactoryGlobalResourcesContextCustomizerFactory$DisableReactorResourceFactoryGlobalResourcesContextCustomizerCustomizer@74235045, org.springframework.boot.test.autoconfigure.OnFailureConditionReportContextCustomizerFactory$OnFailureConditionReportContextCustomizer@30c15d8b, org.springframework.boot.test.autoconfigure.actuate.observability.ObservabilityContextCustomizerFactory$DisableObservabilityContextCustomizer@1f, org.springframework.boot.test.autoconfigure.properties.PropertyMappingContextCustomizer@0, org.springframework.boot.test.autoconfigure.web.servlet.WebDriverContextCustomizer@1573f9fc, org.springframework.test.context.support.DynamicPropertiesContextCustomizer@0, org.springframework.boot.test.context.SpringBootTestAnnotation@8180c271], resourceBasePath = "src/main/webapp", contextLoader = org.springframework.boot.test.context.SpringBootContextLoader, parent = null]
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:180)
+	at org.springframework.test.context.support.DefaultTestContext.getApplicationContext(DefaultTestContext.java:130)
+	at org.springframework.test.context.web.ServletTestExecutionListener.setUpRequestContextIfNecessary(ServletTestExecutionListener.java:200)
+	at org.springframework.test.context.web.ServletTestExecutionListener.prepareTestInstance(ServletTestExecutionListener.java:139)
+	at org.springframework.test.context.TestContextManager.prepareTestInstance(TestContextManager.java:260)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.createTest(SpringJUnit4ClassRunner.java:228)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner$1.runReflectiveCall(SpringJUnit4ClassRunner.java:289)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.methodBlock(SpringJUnit4ClassRunner.java:291)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.runChild(SpringJUnit4ClassRunner.java:247)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.runChild(SpringJUnit4ClassRunner.java:97)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.springframework.test.context.junit4.statements.RunBeforeTestClassCallbacks.evaluate(RunBeforeTestClassCallbacks.java:61)
+	at org.springframework.test.context.junit4.statements.RunAfterTestClassCallbacks.evaluate(RunAfterTestClassCallbacks.java:70)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.run(SpringJUnit4ClassRunner.java:191)
+	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+	at com.intellij.junit4.JUnit4IdeaTestRunner.startRunnerWithArgs(JUnit4IdeaTestRunner.java:69)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater$1.execute(IdeaTestRunner.java:38)
+	at com.intellij.rt.execution.junit.TestsRepeater.repeat(TestsRepeater.java:11)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
+	at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:232)
+	at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:55)
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'openAiAudioSpeechModel' defined in class path resource [org/springframework/ai/model/openai/autoconfigure/OpenAiAudioSpeechAutoConfiguration.class]: Failed to instantiate [org.springframework.ai.openai.OpenAiAudioSpeechModel]: Factory method 'openAiAudioSpeechModel' threw exception with message: OpenAI API key must be set. Use the connection property: spring.ai.openai.api-key or spring.ai.openai.speech.api-key property.
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:657)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:645)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1361)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1191)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:563)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:346)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1155)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1121)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1056)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:987)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:627)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.test.context.SpringBootContextLoader.lambda$loadContext$3(SpringBootContextLoader.java:137)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:58)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:46)
+	at org.springframework.boot.SpringApplication.withHook(SpringApplication.java:1461)
+	at org.springframework.boot.test.context.SpringBootContextLoader$ContextLoaderHook.run(SpringBootContextLoader.java:553)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:137)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:108)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContextInternal(DefaultCacheAwareContextLoaderDelegate.java:225)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:152)
+	... 27 common frames omitted
+Caused by: org.springframework.beans.BeanInstantiationException: Failed to instantiate [org.springframework.ai.openai.OpenAiAudioSpeechModel]: Factory method 'openAiAudioSpeechModel' threw exception with message: OpenAI API key must be set. Use the connection property: spring.ai.openai.api-key or spring.ai.openai.speech.api-key property.
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.lambda$instantiate$0(SimpleInstantiationStrategy.java:199)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiateWithFactoryMethod(SimpleInstantiationStrategy.java:88)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:168)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:653)
+	... 53 common frames omitted
+Caused by: java.lang.IllegalArgumentException: OpenAI API key must be set. Use the connection property: spring.ai.openai.api-key or spring.ai.openai.speech.api-key property.
+	at org.springframework.util.Assert.hasText(Assert.java:253)
+	at org.springframework.ai.model.openai.autoconfigure.OpenAIAutoConfigurationUtil.resolveConnectionProperties(OpenAIAutoConfigurationUtil.java:59)
+	at org.springframework.ai.model.openai.autoconfigure.OpenAiAudioSpeechAutoConfiguration.openAiAudioSpeechModel(OpenAiAudioSpeechAutoConfiguration.java:68)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.lambda$instantiate$0(SimpleInstantiationStrategy.java:171)
+	... 56 common frames omitted
+26-04-04.15:52:48.134 [main            ] INFO  OpenAiTest             - Starting OpenAiTest using Java 17.0.16 with PID 3024 (started by Administrator in D:\jcode\ai-agent-station-study\ai-agent-station-study-app)
+26-04-04.15:52:48.136 [main            ] INFO  OpenAiTest             - The following 1 profile is active: "dev"
+26-04-04.15:52:48.930 [main            ] WARN  ClassPathMapperScanner - No MyBatis mapper was found in '[cn.bugstack.ai]' package. Please check your configuration.
+26-04-04.15:52:49.444 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-04-04.15:52:50.410 [main            ] WARN  GenericWebApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'openAiAudioSpeechModel' defined in class path resource [org/springframework/ai/model/openai/autoconfigure/OpenAiAudioSpeechAutoConfiguration.class]: Failed to instantiate [org.springframework.ai.openai.OpenAiAudioSpeechModel]: Factory method 'openAiAudioSpeechModel' threw exception with message: OpenAI API key must be set. Use the connection property: spring.ai.openai.api-key or spring.ai.openai.speech.api-key property.
+26-04-04.15:52:50.433 [main            ] INFO  ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+26-04-04.15:52:50.449 [main            ] ERROR SpringApplication      - Application run failed
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'openAiAudioSpeechModel' defined in class path resource [org/springframework/ai/model/openai/autoconfigure/OpenAiAudioSpeechAutoConfiguration.class]: Failed to instantiate [org.springframework.ai.openai.OpenAiAudioSpeechModel]: Factory method 'openAiAudioSpeechModel' threw exception with message: OpenAI API key must be set. Use the connection property: spring.ai.openai.api-key or spring.ai.openai.speech.api-key property.
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:657)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:645)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1361)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1191)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:563)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:346)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1155)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1121)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1056)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:987)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:627)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.test.context.SpringBootContextLoader.lambda$loadContext$3(SpringBootContextLoader.java:137)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:58)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:46)
+	at org.springframework.boot.SpringApplication.withHook(SpringApplication.java:1461)
+	at org.springframework.boot.test.context.SpringBootContextLoader$ContextLoaderHook.run(SpringBootContextLoader.java:553)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:137)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:108)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContextInternal(DefaultCacheAwareContextLoaderDelegate.java:225)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:152)
+	at org.springframework.test.context.support.DefaultTestContext.getApplicationContext(DefaultTestContext.java:130)
+	at org.springframework.test.context.web.ServletTestExecutionListener.setUpRequestContextIfNecessary(ServletTestExecutionListener.java:200)
+	at org.springframework.test.context.web.ServletTestExecutionListener.prepareTestInstance(ServletTestExecutionListener.java:139)
+	at org.springframework.test.context.TestContextManager.prepareTestInstance(TestContextManager.java:260)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.createTest(SpringJUnit4ClassRunner.java:228)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner$1.runReflectiveCall(SpringJUnit4ClassRunner.java:289)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.methodBlock(SpringJUnit4ClassRunner.java:291)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.runChild(SpringJUnit4ClassRunner.java:247)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.runChild(SpringJUnit4ClassRunner.java:97)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.springframework.test.context.junit4.statements.RunBeforeTestClassCallbacks.evaluate(RunBeforeTestClassCallbacks.java:61)
+	at org.springframework.test.context.junit4.statements.RunAfterTestClassCallbacks.evaluate(RunAfterTestClassCallbacks.java:70)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.run(SpringJUnit4ClassRunner.java:191)
+	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+	at com.intellij.junit4.JUnit4IdeaTestRunner.startRunnerWithArgs(JUnit4IdeaTestRunner.java:69)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater$1.execute(IdeaTestRunner.java:38)
+	at com.intellij.rt.execution.junit.TestsRepeater.repeat(TestsRepeater.java:11)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
+	at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:232)
+	at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:55)
+Caused by: org.springframework.beans.BeanInstantiationException: Failed to instantiate [org.springframework.ai.openai.OpenAiAudioSpeechModel]: Factory method 'openAiAudioSpeechModel' threw exception with message: OpenAI API key must be set. Use the connection property: spring.ai.openai.api-key or spring.ai.openai.speech.api-key property.
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.lambda$instantiate$0(SimpleInstantiationStrategy.java:199)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiateWithFactoryMethod(SimpleInstantiationStrategy.java:88)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:168)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:653)
+	... 53 common frames omitted
+Caused by: java.lang.IllegalArgumentException: OpenAI API key must be set. Use the connection property: spring.ai.openai.api-key or spring.ai.openai.speech.api-key property.
+	at org.springframework.util.Assert.hasText(Assert.java:253)
+	at org.springframework.ai.model.openai.autoconfigure.OpenAIAutoConfigurationUtil.resolveConnectionProperties(OpenAIAutoConfigurationUtil.java:59)
+	at org.springframework.ai.model.openai.autoconfigure.OpenAiAudioSpeechAutoConfiguration.openAiAudioSpeechModel(OpenAiAudioSpeechAutoConfiguration.java:68)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.lambda$instantiate$0(SimpleInstantiationStrategy.java:171)
+	... 56 common frames omitted
+26-04-04.15:52:50.454 [main            ] WARN  TestContextManager     - Caught exception while allowing TestExecutionListener [org.springframework.test.context.web.ServletTestExecutionListener] to prepare test instance [cn.bugstack.ai.test.spring.ai.OpenAiTest@1a0d313]
+java.lang.IllegalStateException: Failed to load ApplicationContext for [WebMergedContextConfiguration@5aa6da2 testClass = cn.bugstack.ai.test.spring.ai.OpenAiTest, locations = [], classes = [cn.bugstack.ai.Application], contextInitializerClasses = [], activeProfiles = ["dev"], propertySourceDescriptors = [], propertySourceProperties = ["org.springframework.boot.test.context.SpringBootTestContextBootstrapper=true"], contextCustomizers = [org.springframework.boot.test.context.filter.ExcludeFilterContextCustomizer@31304f14, org.springframework.boot.test.json.DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer@459e9125, org.springframework.boot.test.mock.mockito.MockitoContextCustomizer@0, org.springframework.boot.test.web.client.TestRestTemplateContextCustomizer@78691363, org.springframework.boot.test.web.reactive.server.WebTestClientContextCustomizer@5fe94a96, org.springframework.boot.test.web.reactor.netty.DisableReactorResourceFactoryGlobalResourcesContextCustomizerFactory$DisableReactorResourceFactoryGlobalResourcesContextCustomizerCustomizer@5bf0d49, org.springframework.boot.test.autoconfigure.OnFailureConditionReportContextCustomizerFactory$OnFailureConditionReportContextCustomizer@1d296da, org.springframework.boot.test.autoconfigure.actuate.observability.ObservabilityContextCustomizerFactory$DisableObservabilityContextCustomizer@1f, org.springframework.boot.test.autoconfigure.properties.PropertyMappingContextCustomizer@0, org.springframework.boot.test.autoconfigure.web.servlet.WebDriverContextCustomizer@229f66ed, org.springframework.test.context.support.DynamicPropertiesContextCustomizer@0, org.springframework.boot.test.context.SpringBootTestAnnotation@797fb07e], resourceBasePath = "src/main/webapp", contextLoader = org.springframework.boot.test.context.SpringBootContextLoader, parent = null]
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:180)
+	at org.springframework.test.context.support.DefaultTestContext.getApplicationContext(DefaultTestContext.java:130)
+	at org.springframework.test.context.web.ServletTestExecutionListener.setUpRequestContextIfNecessary(ServletTestExecutionListener.java:200)
+	at org.springframework.test.context.web.ServletTestExecutionListener.prepareTestInstance(ServletTestExecutionListener.java:139)
+	at org.springframework.test.context.TestContextManager.prepareTestInstance(TestContextManager.java:260)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.createTest(SpringJUnit4ClassRunner.java:228)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner$1.runReflectiveCall(SpringJUnit4ClassRunner.java:289)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.methodBlock(SpringJUnit4ClassRunner.java:291)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.runChild(SpringJUnit4ClassRunner.java:247)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.runChild(SpringJUnit4ClassRunner.java:97)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.springframework.test.context.junit4.statements.RunBeforeTestClassCallbacks.evaluate(RunBeforeTestClassCallbacks.java:61)
+	at org.springframework.test.context.junit4.statements.RunAfterTestClassCallbacks.evaluate(RunAfterTestClassCallbacks.java:70)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.run(SpringJUnit4ClassRunner.java:191)
+	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+	at com.intellij.junit4.JUnit4IdeaTestRunner.startRunnerWithArgs(JUnit4IdeaTestRunner.java:69)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater$1.execute(IdeaTestRunner.java:38)
+	at com.intellij.rt.execution.junit.TestsRepeater.repeat(TestsRepeater.java:11)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
+	at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:232)
+	at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:55)
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'openAiAudioSpeechModel' defined in class path resource [org/springframework/ai/model/openai/autoconfigure/OpenAiAudioSpeechAutoConfiguration.class]: Failed to instantiate [org.springframework.ai.openai.OpenAiAudioSpeechModel]: Factory method 'openAiAudioSpeechModel' threw exception with message: OpenAI API key must be set. Use the connection property: spring.ai.openai.api-key or spring.ai.openai.speech.api-key property.
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:657)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:645)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1361)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1191)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:563)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:346)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1155)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1121)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1056)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:987)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:627)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.test.context.SpringBootContextLoader.lambda$loadContext$3(SpringBootContextLoader.java:137)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:58)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:46)
+	at org.springframework.boot.SpringApplication.withHook(SpringApplication.java:1461)
+	at org.springframework.boot.test.context.SpringBootContextLoader$ContextLoaderHook.run(SpringBootContextLoader.java:553)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:137)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:108)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContextInternal(DefaultCacheAwareContextLoaderDelegate.java:225)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:152)
+	... 27 common frames omitted
+Caused by: org.springframework.beans.BeanInstantiationException: Failed to instantiate [org.springframework.ai.openai.OpenAiAudioSpeechModel]: Factory method 'openAiAudioSpeechModel' threw exception with message: OpenAI API key must be set. Use the connection property: spring.ai.openai.api-key or spring.ai.openai.speech.api-key property.
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.lambda$instantiate$0(SimpleInstantiationStrategy.java:199)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiateWithFactoryMethod(SimpleInstantiationStrategy.java:88)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:168)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:653)
+	... 53 common frames omitted
+Caused by: java.lang.IllegalArgumentException: OpenAI API key must be set. Use the connection property: spring.ai.openai.api-key or spring.ai.openai.speech.api-key property.
+	at org.springframework.util.Assert.hasText(Assert.java:253)
+	at org.springframework.ai.model.openai.autoconfigure.OpenAIAutoConfigurationUtil.resolveConnectionProperties(OpenAIAutoConfigurationUtil.java:59)
+	at org.springframework.ai.model.openai.autoconfigure.OpenAiAudioSpeechAutoConfiguration.openAiAudioSpeechModel(OpenAiAudioSpeechAutoConfiguration.java:68)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.lambda$instantiate$0(SimpleInstantiationStrategy.java:171)
+	... 56 common frames omitted
+26-04-04.15:54:34.669 [main            ] INFO  OpenAiTest             - Starting OpenAiTest using Java 17.0.16 with PID 25980 (started by Administrator in D:\jcode\ai-agent-station-study\ai-agent-station-study-app)
+26-04-04.15:54:34.670 [main            ] INFO  OpenAiTest             - The following 1 profile is active: "dev"
+26-04-04.15:54:35.433 [main            ] WARN  ClassPathMapperScanner - No MyBatis mapper was found in '[cn.bugstack.ai]' package. Please check your configuration.
+26-04-04.15:54:35.973 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-04-04.15:54:37.301 [main            ] INFO  PgVectorStore          - Using the vector table name: vector_store. Is empty: false
+26-04-04.15:54:37.304 [main            ] INFO  PgVectorStore          - Initializing PGVectorStore schema for table: vector_store in schema: public
+26-04-04.15:54:37.305 [main            ] INFO  PgVectorStore          - vectorTableValidationsEnabled false
+26-04-04.15:54:37.379 [main            ] INFO  OpenAiTest             - Started OpenAiTest in 3.107 seconds (process running for 3.851)
+26-04-04.15:54:46.338 [main            ] INFO  OpenAiTest             - 测试结果(call):{"metadata":{"empty":false,"id":"chatcmpl-DQq86YH4k3vOsn52IHosCcOPnKvbb","model":"gpt-4o-2024-11-20","rateLimit":{},"usage":{"promptTokens":10,"completionTokens":9,"totalTokens":19,"nativeUsage":{"completion_tokens":9,"completion_tokens_details":{"accepted_prediction_tokens":0,"reasoning_tokens":0,"rejected_prediction_tokens":0},"prompt_tokens":10,"prompt_tokens_details":{},"total_tokens":19}}},"result":{"metadata":{"contentFilters":[],"empty":true,"finishReason":"STOP"},"output":{"media":[],"messageType":"ASSISTANT","metadata":{"role":"ASSISTANT","messageType":"ASSISTANT","refusal":"","finishReason":"STOP","annotations":[],"index":0,"id":"chatcmpl-DQq86YH4k3vOsn52IHosCcOPnKvbb"},"text":"1 + 1 = **2**"{"$ref":"$.metadata.rateLimit.usage.nativeUsage.completion_tokens_details.prompt_tokens_details.result.metadata.contentFilters.output.metadata.annotations"}}},"results":[{"$ref":"$.metadata.rateLimit.usage.nativeUsage.completion_tokens_details.prompt_tokens_details.result"}]}
+26-04-04.15:56:41.888 [main            ] INFO  OpenAiTest             - Starting OpenAiTest using Java 17.0.16 with PID 31032 (started by Administrator in D:\jcode\ai-agent-station-study\ai-agent-station-study-app)
+26-04-04.15:56:41.890 [main            ] INFO  OpenAiTest             - The following 1 profile is active: "dev"
+26-04-04.15:56:42.667 [main            ] WARN  ClassPathMapperScanner - No MyBatis mapper was found in '[cn.bugstack.ai]' package. Please check your configuration.
+26-04-04.15:56:43.227 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-04-04.15:56:44.518 [main            ] INFO  PgVectorStore          - Using the vector table name: vector_store. Is empty: false
+26-04-04.15:56:44.521 [main            ] INFO  PgVectorStore          - Initializing PGVectorStore schema for table: vector_store in schema: public
+26-04-04.15:56:44.521 [main            ] INFO  PgVectorStore          - vectorTableValidationsEnabled false
+26-04-04.15:56:44.580 [main            ] INFO  OpenAiTest             - Started OpenAiTest in 3.097 seconds (process running for 3.812)
+26-04-04.15:56:48.316 [main            ] INFO  OpenAiTest             - 测试结果(call):{"metadata":{"empty":false,"id":"chatcmpl-DQqA4yIS2R3DejqAcjY0LcGIYX6Fh","model":"gpt-4o-2024-11-20","rateLimit":{},"usage":{"promptTokens":10,"completionTokens":8,"totalTokens":18,"nativeUsage":{"completion_tokens":8,"completion_tokens_details":{"accepted_prediction_tokens":0,"reasoning_tokens":0,"rejected_prediction_tokens":0},"prompt_tokens":10,"prompt_tokens_details":{},"total_tokens":18}}},"result":{"metadata":{"contentFilters":[],"empty":true,"finishReason":"STOP"},"output":{"media":[],"messageType":"ASSISTANT","metadata":{"role":"ASSISTANT","messageType":"ASSISTANT","refusal":"","finishReason":"STOP","annotations":[],"index":0,"id":"chatcmpl-DQqA4yIS2R3DejqAcjY0LcGIYX6Fh"},"text":"1 + 1 = 2"{"$ref":"$.metadata.rateLimit.usage.nativeUsage.completion_tokens_details.prompt_tokens_details.result.metadata.contentFilters.output.metadata.annotations"}}},"results":[{"$ref":"$.metadata.rateLimit.usage.nativeUsage.completion_tokens_details.prompt_tokens_details.result"}]}
+26-04-04.15:56:48.316 [main            ] INFO  OpenAiTest             - 模型文本结果: 1 + 1 = 2
+26-04-04.16:18:09.603 [main            ] INFO  OpenAiTest             - Starting OpenAiTest using Java 17.0.16 with PID 25772 (started by Administrator in D:\jcode\ai-agent-station-study\ai-agent-station-study-app)
+26-04-04.16:18:09.604 [main            ] INFO  OpenAiTest             - The following 1 profile is active: "dev"
+26-04-04.16:18:10.292 [main            ] WARN  ClassPathMapperScanner - No MyBatis mapper was found in '[cn.bugstack.ai]' package. Please check your configuration.
+26-04-04.16:18:10.779 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-04-04.16:18:12.074 [main            ] INFO  PgVectorStore          - Using the vector table name: vector_store. Is empty: false
+26-04-04.16:18:12.077 [main            ] INFO  PgVectorStore          - Initializing PGVectorStore schema for table: vector_store in schema: public
+26-04-04.16:18:12.077 [main            ] INFO  PgVectorStore          - vectorTableValidationsEnabled false
+26-04-04.16:18:12.132 [main            ] INFO  OpenAiTest             - Started OpenAiTest in 2.916 seconds (process running for 3.629)
+26-04-04.16:18:14.274 [ForkJoinPool.commonPool-worker-1] INFO  OpenAiTest             - 测试结果(call):{"media":[],"messageType":"ASSISTANT","metadata":{"role":"ASSISTANT","messageType":"ASSISTANT","refusal":"","finishReason":"","annotations":[],"index":0,"id":"chatcmpl-DQqUotY1XWt46Y17IS8mU42yxM7OV"},"text":""{"$ref":"$.metadata.annotations"}}
+26-04-04.16:18:14.276 [HttpClient-1-Worker-0] INFO  OpenAiTest             - 测试结果(call):{"media":[],"messageType":"ASSISTANT","metadata":{"role":"ASSISTANT","messageType":"ASSISTANT","refusal":"","finishReason":"","annotations":[],"index":0,"id":"chatcmpl-DQqUotY1XWt46Y17IS8mU42yxM7OV"},"text":"1"{"$ref":"$.metadata.annotations"}}
+26-04-04.16:18:14.276 [HttpClient-1-Worker-0] INFO  OpenAiTest             - 测试结果(call):{"media":[],"messageType":"ASSISTANT","metadata":{"role":"ASSISTANT","messageType":"ASSISTANT","refusal":"","finishReason":"","annotations":[],"index":0,"id":"chatcmpl-DQqUotY1XWt46Y17IS8mU42yxM7OV"},"text":" +"{"$ref":"$.metadata.annotations"}}
+26-04-04.16:18:14.277 [HttpClient-1-Worker-0] INFO  OpenAiTest             - 测试结果(call):{"media":[],"messageType":"ASSISTANT","metadata":{"role":"ASSISTANT","messageType":"ASSISTANT","refusal":"","finishReason":"","annotations":[],"index":0,"id":"chatcmpl-DQqUotY1XWt46Y17IS8mU42yxM7OV"},"text":" "{"$ref":"$.metadata.annotations"}}
+26-04-04.16:18:14.337 [HttpClient-1-Worker-0] INFO  OpenAiTest             - 测试结果(call):{"media":[],"messageType":"ASSISTANT","metadata":{"role":"ASSISTANT","messageType":"ASSISTANT","refusal":"","finishReason":"","annotations":[],"index":0,"id":"chatcmpl-DQqUotY1XWt46Y17IS8mU42yxM7OV"},"text":"1"{"$ref":"$.metadata.annotations"}}
+26-04-04.16:18:14.338 [HttpClient-1-Worker-0] INFO  OpenAiTest             - 测试结果(call):{"media":[],"messageType":"ASSISTANT","metadata":{"role":"ASSISTANT","messageType":"ASSISTANT","refusal":"","finishReason":"","annotations":[],"index":0,"id":"chatcmpl-DQqUotY1XWt46Y17IS8mU42yxM7OV"},"text":" ="{"$ref":"$.metadata.annotations"}}
+26-04-04.16:18:14.340 [HttpClient-1-Worker-0] INFO  OpenAiTest             - 测试结果(call):{"media":[],"messageType":"ASSISTANT","metadata":{"role":"ASSISTANT","messageType":"ASSISTANT","refusal":"","finishReason":"","annotations":[],"index":0,"id":"chatcmpl-DQqUotY1XWt46Y17IS8mU42yxM7OV"},"text":" "{"$ref":"$.metadata.annotations"}}
+26-04-04.16:18:14.340 [HttpClient-1-Worker-0] INFO  OpenAiTest             - 测试结果(call):{"media":[],"messageType":"ASSISTANT","metadata":{"role":"ASSISTANT","messageType":"ASSISTANT","refusal":"","finishReason":"","annotations":[],"index":0,"id":"chatcmpl-DQqUotY1XWt46Y17IS8mU42yxM7OV"},"text":"2"{"$ref":"$.metadata.annotations"}}
+26-04-04.16:18:14.341 [HttpClient-1-Worker-0] INFO  OpenAiTest             - 测试结果(call):{"media":[],"messageType":"ASSISTANT","metadata":{"role":"ASSISTANT","messageType":"ASSISTANT","refusal":"","finishReason":"STOP","annotations":[],"index":0,"id":"chatcmpl-DQqUotY1XWt46Y17IS8mU42yxM7OV"}{"$ref":"$.metadata.annotations"}}
+26-04-04.16:18:14.342 [HttpClient-1-Worker-0] INFO  OpenAiTest             - 测试结果(stream): done!
+26-04-04.17:23:30.914 [main            ] INFO  OpenAiTest             - Starting OpenAiTest using Java 17.0.16 with PID 34528 (started by Administrator in D:\jcode\ai-agent-station-study\ai-agent-station-study-app)
+26-04-04.17:23:30.916 [main            ] INFO  OpenAiTest             - The following 1 profile is active: "dev"
+26-04-04.17:23:31.733 [main            ] WARN  ClassPathMapperScanner - No MyBatis mapper was found in '[cn.bugstack.ai]' package. Please check your configuration.
+26-04-04.17:23:32.274 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-04-04.17:23:33.664 [main            ] INFO  PgVectorStore          - Using the vector table name: vector_store. Is empty: false
+26-04-04.17:23:33.667 [main            ] INFO  PgVectorStore          - Initializing PGVectorStore schema for table: vector_store in schema: public
+26-04-04.17:23:33.667 [main            ] INFO  PgVectorStore          - vectorTableValidationsEnabled false
+26-04-04.17:23:33.713 [main            ] INFO  OpenAiTest             - Started OpenAiTest in 3.217 seconds (process running for 4.031)
+26-04-04.17:24:55.015 [main            ] INFO  OpenAiTest             - Starting OpenAiTest using Java 17.0.16 with PID 21556 (started by Administrator in D:\jcode\ai-agent-station-study\ai-agent-station-study-app)
+26-04-04.17:24:55.018 [main            ] INFO  OpenAiTest             - The following 1 profile is active: "dev"
+26-04-04.17:24:55.800 [main            ] WARN  ClassPathMapperScanner - No MyBatis mapper was found in '[cn.bugstack.ai]' package. Please check your configuration.
+26-04-04.17:24:56.304 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-04-04.17:24:57.622 [main            ] INFO  PgVectorStore          - Using the vector table name: vector_store. Is empty: false
+26-04-04.17:24:57.625 [main            ] INFO  PgVectorStore          - Initializing PGVectorStore schema for table: vector_store in schema: public
+26-04-04.17:24:57.625 [main            ] INFO  PgVectorStore          - vectorTableValidationsEnabled false
+26-04-04.17:24:57.674 [main            ] INFO  OpenAiTest             - Started OpenAiTest in 3.085 seconds (process running for 4.007)
+26-04-04.17:24:58.797 [main            ] INFO  TextSplitter           - Splitting up document into 2 chunks.
+26-04-04.17:25:12.832 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+26-04-04.17:28:52.942 [main            ] INFO  OpenAiTest             - Starting OpenAiTest using Java 17.0.16 with PID 26588 (started by Administrator in D:\jcode\ai-agent-station-study\ai-agent-station-study-app)
+26-04-04.17:28:52.943 [main            ] INFO  OpenAiTest             - The following 1 profile is active: "dev"
+26-04-04.17:28:53.658 [main            ] WARN  ClassPathMapperScanner - No MyBatis mapper was found in '[cn.bugstack.ai]' package. Please check your configuration.
+26-04-04.17:28:54.193 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-04-04.17:28:55.417 [main            ] INFO  PgVectorStore          - Using the vector table name: vector_store. Is empty: false
+26-04-04.17:28:55.421 [main            ] INFO  PgVectorStore          - Initializing PGVectorStore schema for table: vector_store in schema: public
+26-04-04.17:28:55.421 [main            ] INFO  PgVectorStore          - vectorTableValidationsEnabled false
+26-04-04.17:28:55.466 [main            ] INFO  OpenAiTest             - Started OpenAiTest in 2.947 seconds (process running for 3.776)
+26-04-04.17:28:56.627 [main            ] INFO  TextSplitter           - Splitting up document into 2 chunks.
+26-04-04.17:29:03.234 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+26-04-04.17:34:24.648 [main            ] INFO  OpenAiTest             - Starting OpenAiTest using Java 17.0.16 with PID 1844 (started by Administrator in D:\jcode\ai-agent-station-study\ai-agent-station-study-app)
+26-04-04.17:34:24.650 [main            ] INFO  OpenAiTest             - The following 1 profile is active: "dev"
+26-04-04.17:34:25.426 [main            ] WARN  ClassPathMapperScanner - No MyBatis mapper was found in '[cn.bugstack.ai]' package. Please check your configuration.
+26-04-04.17:34:25.923 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-04-04.17:34:27.200 [main            ] INFO  PgVectorStore          - Using the vector table name: vector_store. Is empty: false
+26-04-04.17:34:27.202 [main            ] INFO  PgVectorStore          - Initializing PGVectorStore schema for table: vector_store in schema: public
+26-04-04.17:34:27.203 [main            ] INFO  PgVectorStore          - vectorTableValidationsEnabled false
+26-04-04.17:34:27.246 [main            ] INFO  OpenAiTest             - Started OpenAiTest in 3.025 seconds (process running for 3.966)
+26-04-04.17:34:28.483 [main            ] INFO  TextSplitter           - Splitting up document into 2 chunks.
+26-04-04.17:34:33.234 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+26-04-04.17:38:33.930 [main            ] INFO  OpenAiTest             - Starting OpenAiTest using Java 17.0.16 with PID 31928 (started by Administrator in D:\jcode\ai-agent-station-study\ai-agent-station-study-app)
+26-04-04.17:38:33.932 [main            ] INFO  OpenAiTest             - The following 1 profile is active: "dev"
+26-04-04.17:38:34.631 [main            ] WARN  ClassPathMapperScanner - No MyBatis mapper was found in '[cn.bugstack.ai]' package. Please check your configuration.
+26-04-04.17:38:35.206 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-04-04.17:38:36.417 [main            ] INFO  PgVectorStore          - Using the vector table name: vector_store. Is empty: false
+26-04-04.17:38:36.421 [main            ] INFO  PgVectorStore          - Initializing PGVectorStore schema for table: vector_store in schema: public
+26-04-04.17:38:36.421 [main            ] INFO  PgVectorStore          - vectorTableValidationsEnabled false
+26-04-04.17:38:36.467 [main            ] INFO  OpenAiTest             - Started OpenAiTest in 2.971 seconds (process running for 3.818)
+26-04-04.17:38:37.712 [main            ] INFO  TextSplitter           - Splitting up document into 2 chunks.
+26-04-04.17:38:46.861 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+26-04-04.20:37:26.272 [main            ] INFO  OpenAiTest             - Starting OpenAiTest using Java 17.0.16 with PID 28912 (started by Administrator in D:\jcode\ai-agent-station-study\ai-agent-station-study-app)
+26-04-04.20:37:26.274 [main            ] INFO  OpenAiTest             - The following 1 profile is active: "dev"
+26-04-04.20:37:26.996 [main            ] WARN  ClassPathMapperScanner - No MyBatis mapper was found in '[cn.bugstack.ai]' package. Please check your configuration.
+26-04-04.20:37:27.540 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-04-04.20:37:28.915 [main            ] INFO  PgVectorStore          - Using the vector table name: vector_store. Is empty: false
+26-04-04.20:37:28.918 [main            ] INFO  PgVectorStore          - Initializing PGVectorStore schema for table: vector_store in schema: public
+26-04-04.20:37:28.918 [main            ] INFO  PgVectorStore          - vectorTableValidationsEnabled false
+26-04-04.20:37:28.968 [main            ] INFO  OpenAiTest             - Started OpenAiTest in 3.114 seconds (process running for 3.889)
+26-04-04.20:37:30.120 [main            ] INFO  TextSplitter           - Splitting up document into 2 chunks.
+26-04-04.20:37:35.815 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+26-04-04.20:37:36.676 [main            ] INFO  HikariPool             - Retail_HikariCP - Added connection org.postgresql.jdbc.PgConnection@1727240a
+26-04-04.20:37:36.679 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+26-04-04.20:37:36.778 [SpringApplicationShutdownHook] INFO  HikariDataSource       - Retail_HikariCP - Shutdown initiated...
+26-04-04.20:37:36.779 [SpringApplicationShutdownHook] INFO  HikariDataSource       - Retail_HikariCP - Shutdown completed.
+26-04-04.20:41:25.082 [main            ] INFO  OpenAiTest             - Starting OpenAiTest using Java 17.0.16 with PID 35248 (started by Administrator in D:\jcode\ai-agent-station-study\ai-agent-station-study-app)
+26-04-04.20:41:25.084 [main            ] INFO  OpenAiTest             - The following 1 profile is active: "dev"
+26-04-04.20:41:25.807 [main            ] WARN  ClassPathMapperScanner - No MyBatis mapper was found in '[cn.bugstack.ai]' package. Please check your configuration.
+26-04-04.20:41:26.304 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-04-04.20:41:27.580 [main            ] INFO  PgVectorStore          - Using the vector table name: vector_store. Is empty: false
+26-04-04.20:41:27.588 [main            ] INFO  PgVectorStore          - Initializing PGVectorStore schema for table: vector_store in schema: public
+26-04-04.20:41:27.588 [main            ] INFO  PgVectorStore          - vectorTableValidationsEnabled false
+26-04-04.20:41:27.635 [main            ] INFO  OpenAiTest             - Started OpenAiTest in 2.979 seconds (process running for 3.896)
+26-04-04.20:41:28.702 [main            ] INFO  TextSplitter           - Splitting up document into 2 chunks.
+26-04-04.20:41:37.069 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+26-04-04.20:41:38.050 [main            ] INFO  HikariPool             - Retail_HikariCP - Added connection org.postgresql.jdbc.PgConnection@2dc4ebeb
+26-04-04.20:41:38.051 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+26-04-04.20:41:38.122 [SpringApplicationShutdownHook] INFO  HikariDataSource       - Retail_HikariCP - Shutdown initiated...
+26-04-04.20:41:38.123 [SpringApplicationShutdownHook] INFO  HikariDataSource       - Retail_HikariCP - Shutdown completed.
+26-04-04.21:09:28.455 [main            ] INFO  OpenAiTest             - Starting OpenAiTest using Java 17.0.16 with PID 33064 (started by Administrator in D:\jcode\ai-agent-station-study\ai-agent-station-study-app)
+26-04-04.21:09:28.456 [main            ] INFO  OpenAiTest             - The following 1 profile is active: "dev"
+26-04-04.21:09:29.206 [main            ] WARN  ClassPathMapperScanner - No MyBatis mapper was found in '[cn.bugstack.ai]' package. Please check your configuration.
+26-04-04.21:09:29.747 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-04-04.21:09:31.012 [main            ] INFO  PgVectorStore          - Using the vector table name: vector_store. Is empty: false
+26-04-04.21:09:31.015 [main            ] INFO  PgVectorStore          - Initializing PGVectorStore schema for table: vector_store in schema: public
+26-04-04.21:09:31.015 [main            ] INFO  PgVectorStore          - vectorTableValidationsEnabled false
+26-04-04.21:09:31.060 [main            ] INFO  OpenAiTest             - Started OpenAiTest in 3.013 seconds (process running for 3.871)
+26-04-04.21:09:32.250 [main            ] INFO  TextSplitter           - Splitting up document into 2 chunks.
+26-04-04.21:09:39.098 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+26-04-04.21:09:39.906 [main            ] INFO  HikariPool             - Retail_HikariCP - Added connection org.postgresql.jdbc.PgConnection@5cc6d7f0
+26-04-04.21:09:39.909 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+26-04-04.21:09:40.029 [SpringApplicationShutdownHook] INFO  HikariDataSource       - Retail_HikariCP - Shutdown initiated...
+26-04-04.21:09:40.741 [SpringApplicationShutdownHook] INFO  HikariDataSource       - Retail_HikariCP - Shutdown completed.
+26-04-04.21:13:47.791 [main            ] INFO  OpenAiTest             - Starting OpenAiTest using Java 17.0.16 with PID 33888 (started by Administrator in D:\jcode\ai-agent-station-study\ai-agent-station-study-app)
+26-04-04.21:13:47.792 [main            ] INFO  OpenAiTest             - The following 1 profile is active: "dev"
+26-04-04.21:13:48.515 [main            ] WARN  ClassPathMapperScanner - No MyBatis mapper was found in '[cn.bugstack.ai]' package. Please check your configuration.
+26-04-04.21:13:49.045 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-04-04.21:13:50.270 [main            ] INFO  PgVectorStore          - Using the vector table name: vector_store. Is empty: false
+26-04-04.21:13:50.273 [main            ] INFO  PgVectorStore          - Initializing PGVectorStore schema for table: vector_store in schema: public
+26-04-04.21:13:50.273 [main            ] INFO  PgVectorStore          - vectorTableValidationsEnabled false
+26-04-04.21:13:50.316 [main            ] INFO  OpenAiTest             - Started OpenAiTest in 2.933 seconds (process running for 3.735)
+26-04-04.21:13:51.474 [main            ] INFO  TextSplitter           - Splitting up document into 2 chunks.
+26-04-04.21:14:01.529 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+26-04-04.21:14:02.443 [main            ] INFO  HikariPool             - Retail_HikariCP - Added connection org.postgresql.jdbc.PgConnection@5366bb3f
+26-04-04.21:14:02.444 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+26-04-04.21:14:02.750 [SpringApplicationShutdownHook] INFO  HikariDataSource       - Retail_HikariCP - Shutdown initiated...
+26-04-04.21:14:03.006 [SpringApplicationShutdownHook] INFO  HikariDataSource       - Retail_HikariCP - Shutdown completed.
+26-04-04.21:17:25.603 [main            ] INFO  OpenAiTest             - Starting OpenAiTest using Java 17.0.16 with PID 4756 (started by Administrator in D:\jcode\ai-agent-station-study\ai-agent-station-study-app)
+26-04-04.21:17:25.605 [main            ] INFO  OpenAiTest             - The following 1 profile is active: "dev"
+26-04-04.21:17:26.321 [main            ] WARN  ClassPathMapperScanner - No MyBatis mapper was found in '[cn.bugstack.ai]' package. Please check your configuration.
+26-04-04.21:17:26.904 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-04-04.21:17:28.171 [main            ] INFO  PgVectorStore          - Using the vector table name: vector_store. Is empty: false
+26-04-04.21:17:28.174 [main            ] INFO  PgVectorStore          - Initializing PGVectorStore schema for table: vector_store in schema: public
+26-04-04.21:17:28.174 [main            ] INFO  PgVectorStore          - vectorTableValidationsEnabled false
+26-04-04.21:17:28.216 [main            ] INFO  OpenAiTest             - Started OpenAiTest in 3.043 seconds (process running for 3.862)
+26-04-04.21:17:29.408 [main            ] INFO  TextSplitter           - Splitting up document into 2 chunks.
+26-04-04.21:17:37.637 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+26-04-04.21:17:38.095 [main            ] INFO  HikariPool             - Retail_HikariCP - Added connection org.postgresql.jdbc.PgConnection@5456b179
+26-04-04.21:17:38.096 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+26-04-04.21:17:38.515 [SpringApplicationShutdownHook] INFO  HikariDataSource       - Retail_HikariCP - Shutdown initiated...
+26-04-04.21:17:38.940 [SpringApplicationShutdownHook] INFO  HikariDataSource       - Retail_HikariCP - Shutdown completed.
+26-04-04.21:23:19.222 [main            ] INFO  OpenAiTest             - Starting OpenAiTest using Java 17.0.16 with PID 32312 (started by Administrator in D:\jcode\ai-agent-station-study\ai-agent-station-study-app)
+26-04-04.21:23:19.225 [main            ] INFO  OpenAiTest             - The following 1 profile is active: "dev"
+26-04-04.21:23:19.947 [main            ] WARN  ClassPathMapperScanner - No MyBatis mapper was found in '[cn.bugstack.ai]' package. Please check your configuration.
+26-04-04.21:23:20.547 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-04-04.21:23:21.845 [main            ] INFO  PgVectorStore          - Using the vector table name: vector_store. Is empty: false
+26-04-04.21:23:21.845 [main            ] INFO  PgVectorStore          - Initializing PGVectorStore schema for table: vector_store in schema: public
+26-04-04.21:23:21.845 [main            ] INFO  PgVectorStore          - vectorTableValidationsEnabled false
+26-04-04.21:23:21.890 [main            ] INFO  OpenAiTest             - Started OpenAiTest in 3.093 seconds (process running for 3.905)
+26-04-04.21:23:23.002 [main            ] INFO  TextSplitter           - Splitting up document into 2 chunks.
+26-04-04.21:23:26.868 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+26-04-04.21:23:27.294 [main            ] INFO  HikariPool             - Retail_HikariCP - Added connection org.postgresql.jdbc.PgConnection@67c599ba
+26-04-04.21:23:27.295 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+26-04-04.21:23:27.478 [main            ] INFO  OpenAiTest             - 上传成功
+26-04-04.21:23:27.485 [SpringApplicationShutdownHook] INFO  HikariDataSource       - Retail_HikariCP - Shutdown initiated...
+26-04-04.21:23:27.704 [SpringApplicationShutdownHook] INFO  HikariDataSource       - Retail_HikariCP - Shutdown completed.
+26-04-04.21:53:49.660 [main            ] INFO  OpenAiTest             - Starting OpenAiTest using Java 17.0.16 with PID 31992 (started by Administrator in D:\jcode\ai-agent-station-study\ai-agent-station-study-app)
+26-04-04.21:53:49.662 [main            ] INFO  OpenAiTest             - The following 1 profile is active: "dev"
+26-04-04.21:53:50.394 [main            ] WARN  ClassPathMapperScanner - No MyBatis mapper was found in '[cn.bugstack.ai]' package. Please check your configuration.
+26-04-04.21:53:50.912 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-04-04.21:53:52.166 [main            ] INFO  PgVectorStore          - Using the vector table name: vector_store. Is empty: false
+26-04-04.21:53:52.170 [main            ] INFO  PgVectorStore          - Initializing PGVectorStore schema for table: vector_store in schema: public
+26-04-04.21:53:52.170 [main            ] INFO  PgVectorStore          - vectorTableValidationsEnabled false
+26-04-04.21:53:52.217 [main            ] INFO  OpenAiTest             - Started OpenAiTest in 2.998 seconds (process running for 3.876)
+26-04-04.21:53:57.886 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+26-04-04.21:53:58.877 [main            ] INFO  HikariPool             - Retail_HikariCP - Added connection org.postgresql.jdbc.PgConnection@6b93b6e7
+26-04-04.21:53:58.879 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+26-04-04.21:54:01.352 [main            ] INFO  OpenAiTest             - 测试结果：{"metadata":{"empty":false,"id":"chatcmpl-DQvjm58VKT5HpBITT0H6J7DZzxOGI","model":"gpt-4o-2024-11-20","rateLimit":{},"usage":{"promptTokens":71,"completionTokens":4,"totalTokens":75,"nativeUsage":{"completion_tokens":4,"completion_tokens_details":{"accepted_prediction_tokens":0,"reasoning_tokens":0,"rejected_prediction_tokens":0},"prompt_tokens":71,"prompt_tokens_details":{},"total_tokens":75}}},"result":{"metadata":{"contentFilters":[],"empty":true,"finishReason":"STOP"},"output":{"media":[],"messageType":"ASSISTANT","metadata":{"role":"ASSISTANT","messageType":"ASSISTANT","refusal":"","finishReason":"STOP","index":0,"annotations":[],"id":"chatcmpl-DQvjm58VKT5HpBITT0H6J7DZzxOGI"},"text":"我不知道。"{"$ref":"$.metadata.rateLimit.usage.nativeUsage.completion_tokens_details.prompt_tokens_details.result.metadata.contentFilters.output.metadata.annotations"}}},"results":[{"$ref":"$.metadata.rateLimit.usage.nativeUsage.completion_tokens_details.prompt_tokens_details.result"}]}
+26-04-04.21:54:01.360 [SpringApplicationShutdownHook] INFO  HikariDataSource       - Retail_HikariCP - Shutdown initiated...
+26-04-04.21:54:01.380 [SpringApplicationShutdownHook] INFO  HikariDataSource       - Retail_HikariCP - Shutdown completed.
+26-04-04.22:06:39.978 [main            ] INFO  OpenAiTest             - Starting OpenAiTest using Java 17.0.16 with PID 30804 (started by Administrator in D:\jcode\ai-agent-station-study\ai-agent-station-study-app)
+26-04-04.22:06:39.980 [main            ] INFO  OpenAiTest             - The following 1 profile is active: "dev"
+26-04-04.22:06:40.685 [main            ] WARN  ClassPathMapperScanner - No MyBatis mapper was found in '[cn.bugstack.ai]' package. Please check your configuration.
+26-04-04.22:06:41.175 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-04-04.22:06:42.413 [main            ] INFO  PgVectorStore          - Using the vector table name: vector_store. Is empty: false
+26-04-04.22:06:42.417 [main            ] INFO  PgVectorStore          - Initializing PGVectorStore schema for table: vector_store in schema: public
+26-04-04.22:06:42.417 [main            ] INFO  PgVectorStore          - vectorTableValidationsEnabled false
+26-04-04.22:06:42.459 [main            ] INFO  OpenAiTest             - Started OpenAiTest in 2.903 seconds (process running for 3.679)
+26-04-04.22:06:49.613 [main            ] INFO  OpenAiTest             - 测试结果(images):{"metadata":{"empty":false,"id":"chatcmpl-DQvw86NL0FJ9ePrcWqhgZipnolkiv","model":"gpt-4o-2024-11-20","rateLimit":{},"usage":{"promptTokens":235,"completionTokens":208,"totalTokens":443,"nativeUsage":{"completion_tokens":208,"completion_tokens_details":{"accepted_prediction_tokens":0,"reasoning_tokens":0,"rejected_prediction_tokens":0},"prompt_tokens":235,"prompt_tokens_details":{},"total_tokens":443}}},"result":{"metadata":{"contentFilters":[],"empty":true,"finishReason":"STOP"},"output":{"media":[],"messageType":"ASSISTANT","metadata":{"role":"ASSISTANT","messageType":"ASSISTANT","finishReason":"STOP","refusal":"","index":0,"annotations":[],"id":"chatcmpl-DQvw86NL0FJ9ePrcWqhgZipnolkiv"},"text":"这是一张卡通风格的图片，主要内容是一只棕色的小狗。小狗有着垂耳、大眼睛，并带有惊讶或疑惑的表情，尾巴向上翘起。它的身体颜色为棕色，并带有一些深色斑点。\n\n**可能用途：**\n1. **装饰用途**：这张图片可以用于卡通主题的装饰，例如儿童房间贴纸、书籍插图或壁画。\n2. **教育内容**：它可以作为教学素材，用于讲述与动物相关的故事或传递情感表达。\n3. **表情包或表情符号**：由于小狗的表情生动，可以用于社交媒体或聊天软件中的表情包，表达惊讶或困惑的情绪。\n4. **品牌或产品设计**：适合用于宠物相关的品牌标志、包装设计或宣传材料。"{"$ref":"$.metadata.rateLimit.usage.nativeUsage.completion_tokens_details.prompt_tokens_details.result.metadata.contentFilters.output.metadata.annotations"}}},"results":[{"$ref":"$.metadata.rateLimit.usage.nativeUsage.completion_tokens_details.prompt_tokens_details.result"}]}
